@@ -132,8 +132,7 @@ fun TodayScreen(cards: List<Flashcard>, onStart: () -> Unit, onAdd: () -> Unit, 
     Column(modifier.fillMaxSize().padding(horizontal = 20.dp).padding(top = 18.dp)) {
         Text("YOUR DAILY PRACTICE", color = Muted, fontSize = 11.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.5.sp)
         Spacer(Modifier.height(8.dp))
-        Text("Small sessions.
-Lasting vocabulary.", color = Ink, fontSize = 30.sp, lineHeight = 36.sp, fontWeight = FontWeight.ExtraBold)
+        Text("Small sessions.\nLasting vocabulary.", color = Ink, fontSize = 30.sp, lineHeight = 36.sp, fontWeight = FontWeight.ExtraBold)
         Spacer(Modifier.height(20.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             StatTile("DUE TODAY", due.toString(), Modifier.weight(1f))
